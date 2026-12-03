@@ -1,7 +1,9 @@
 # dart_monty_core
 
-<h1>Consolidated into <a href="/runyaga/dart_monty">dart_monty</a></h1>
+<h1>Consolidated into <a href="https://github.com/runyaga/dart_monty">dart_monty</a></h1>
 
+<p>This package has been archived.  Use the `dart_monty` package.</p>
+  
 <p align="center">
   <img src="https://raw.githubusercontent.com/runyaga/dart_monty/main/docs/assets/dart_monty.jpg" alt="dart_monty_core" width="280">
 </p>
